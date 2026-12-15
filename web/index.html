@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>潮汐钟琴 · PearlCanon</title>
+    <style>
+      /* design.css */
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <svg
+          viewBox="0 0 50 50"
+          width="46"
+          height="46"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+        >
+          <path
+            d="M20 40Q-3 25 6 16 Q6 9 14 10 Q17 4 21 6 Q25 1 29 6 Q35 4 37 10 Q45 9 45 17 Q52 27 30 40 Z"
+          />
+          <path
+            d="M20 36Q12 19 6 16M21 32L14 10M23 29L21 6M30 36Q39 19 45 17M29 32L37 10M27 29L29 6M18 44Q25 41 32 44"
+          />
+          <circle cx="25" cy="35" r="4" fill="currentColor" />
+        </svg>
+        <div><strong>潮汐钟琴</strong><small>PEARL CANON</small></div>
+      </div>
+      <div class="actions">
+        <span id="progress"></span><button id="help">玩法</button
+        ><button id="picker">
+          <svg width="17" height="17" viewBox="0 0 18 18" fill="none" stroke="currentColor">
+            <path d="M1 1h6v6H1zM11 1h6v6h-6zM1 11h6v6H1zM11 11h6v6h-6z" /></svg
+          >选关
+        </button>
+      </div>
+    </header>
+    <main>
+      <section>
+        <div class="heading">
+          <div>
+            <small id="chapter"></small>
+            <h1 id="title"></h1>
+          </div>
+          <div class="actions"><button id="undo">↶　撤销</button><button id="reset">重置</button></div>
+        </div>
+        <div class="stage">
+          <svg
+            id="sea"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 834 506"
+            aria-label="五弦钟琴，点虚线移动音桥"
+          >
+            <g id="art"></g>
+            <g id="instrument"></g>
+            <g id="drops" pointer-events="none"></g>
+          </svg>
+          <div class="caption"><em>✧</em><span id="tip" role="status"></span></div>
+          <div id="compact"></div>
+        </div>
+        <div class="transport">
+          <button id="play" class="gold">▶　播放落珠</button><button id="hear">♫　聆听目标</button>
+          <label
+            ><select id="tempo" aria-label="播放速度">
+              <option>72</option>
+              <option selected>108</option>
+              <option>144</option>
+              <option>180</option>
+            </select>
+            BPM</label
+          >
+          <button id="save" title="将当前排列导出为 WAV 音频">
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 16 16"
+              stroke="currentColor"
+              stroke-width="1.5"
+              fill="none"
+            >
+              <path d="M8 1V11M3 6L8 11L13 6M1 11V15H15V11" /></svg
+            >WAV
+          </button>
+        </div>
+      </section>
+      <aside>
+        <div class="scorehead">
+          <div>
+            <small>THE SCORE</small>
+            <h2>回声谱</h2>
+          </div>
+          <span id="delta"></span>
+        </div>
+        <div id="grid" role="img" aria-label="当前旋律与目标对照"></div>
+        <div class="legend">
+          <span><b class="match"></b>吻合</span><span><b class="miss"></b>缺少</span
+          ><span><b class="extra"></b>多出</span>
+        </div>
+        <div class="divider">✧</div>
+        <div class="card">
+          <div class="scorehead">
+            <h3 id="state">调音手记</h3>
+            <span id="moves"></span>
+          </div>
+          <p id="lesson"></p>
+          <div class="mini" id="mini"></div>
+          <button id="hint">✧　给我一点提示</button>
+          <button id="next" class="gold" hidden>下一关　→</button>
+        </div>
+      </aside>
+    </main>
+    <footer><span>PEARL CANON　/　01</span><span id="storage">进度保存在此浏览器</span></footer>
+    <dialog id="dialog">
+      <div class="scorehead">
+        <h2 id="dialogtitle"></h2>
+        <button id="close" aria-label="关闭">×</button>
+      </div>
+      <div id="body"></div>
+    </dialog>
+    <script>
+      /* core.js */
+    </script>
+    <script>
+      /* levels.js */
+    </script>
+    <script>
+      /* chimes.js */
+    </script>
+    <script>
+      /* ocean.js */
+    </script>
+    <script>
+      /* app.js */
+    </script>
+  </body>
+</html>
